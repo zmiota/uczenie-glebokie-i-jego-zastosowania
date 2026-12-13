@@ -1,0 +1,1 @@
+# W-danym-repozytorium-powinny-znale-si-wszystkie-rozwiazane-skrypty-plik-ze-sprawozdaniem-.
